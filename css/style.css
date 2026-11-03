@@ -36,7 +36,7 @@ a { color: inherit; }
   backdrop-filter: blur(18px);
 }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--brown-deep); font-size: 1.02rem; font-weight: 850; letter-spacing: -.03em; text-decoration: none; white-space: nowrap; }
-.brand-mark { display: grid; width: 36px; height: 36px; place-items: center; color: #fff8ed; background: var(--brown); border-radius: 12px; font-family: Georgia, serif; font-size: 1.46rem; line-height: 1; box-shadow: 0 5px 13px rgba(73, 41, 23, .2); }
+.brand-mark { display: block; width: 36px; height: 36px; border-radius: 12px; object-fit: cover; box-shadow: 0 5px 13px rgba(73, 41, 23, .2); }
 .site-nav { display: flex; align-items: center; gap: 5px; margin-left: auto; }
 .site-nav a { padding: 8px 11px; border-radius: 9px; color: var(--muted); font-size: .92rem; font-weight: 720; text-decoration: none; white-space: nowrap; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--brown-deep); background: rgba(105, 65, 40, .08); }
@@ -53,13 +53,9 @@ h2 { margin: 0; color: var(--brown-deep); font-size: clamp(2rem, 4vw, 3.55rem); 
 h3 { margin: 0 0 8px; color: var(--brown-deep); font-size: 1.17rem; line-height: 1.2; }
 .lead { max-width: 605px; margin: 24px 0 0; color: var(--muted); font-size: clamp(1.05rem, 1.7vw, 1.28rem); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 32px; }
-.app-store-badge { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 16px 7px 13px; color: #fff; background: #1d1b1a; border-radius: 9px; box-shadow: 0 7px 15px rgba(45, 30, 22, .15); text-decoration: none; }
+.app-store-badge { display: inline-flex; align-items: center; line-height: 0; text-decoration: none; }
+.app-store-badge img { display: block; width: auto; height: 48px; }
 .app-store-badge:hover { transform: translateY(-1px); }
-.app-store-badge .apple { position: relative; display: block; width: 21px; height: 25px; color: transparent; background: white; border-radius: 46% 46% 52% 52%; transform: rotate(-13deg) scale(.72); }
-.app-store-badge .apple::before { content: ""; position: absolute; width: 11px; height: 7px; top: -6px; right: -3px; background: white; border-radius: 10px 1px 10px 1px; transform: rotate(35deg); }
-.app-store-badge small, .app-store-badge strong { display: block; line-height: 1.1; }
-.app-store-badge small { font-size: .57rem; letter-spacing: .02em; }
-.app-store-badge strong { font-size: 1.22rem; font-weight: 650; letter-spacing: -.04em; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 9px; color: var(--brown-deep); background: rgba(255, 250, 242, .7); font-weight: 800; text-decoration: none; }
 .button:hover { background: var(--white); border-color: #cdb797; }
 .app-store-note { margin: 12px 0 0; color: #9d8f83; font-size: .8rem; }
